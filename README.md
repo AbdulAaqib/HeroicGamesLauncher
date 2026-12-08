@@ -236,6 +236,8 @@ The Setup will create shortcuts to Heroic on your Desktop and in your Start Menu
 If you use Homebrew, you can run `brew install --cask --no-quarantine heroic` to install Heroic.  
 Otherwise, download the file ending in .dmg from the [latest release](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/releases/latest), double-click it to mount it, and drag the "Heroic" application into the "Applications" folder.
 
+For help with embedded Windows browsers, see [Diagnosing embedded browser failures with Wine on macOS](doc/macos_embedded_browser.md).
+
 ## Development environment
 
 This part will walk you through setting up a development environment so you can build Heroic binaries yourself or make changes to the code.
